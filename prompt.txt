@@ -1,0 +1,3 @@
+Jese's words:
+Build a fast Python 3.13 stdlib maze solver for the 64-Maze Blitz bounty;
+bidirectional BFS; file-mode I/O first, stdin fallback.
